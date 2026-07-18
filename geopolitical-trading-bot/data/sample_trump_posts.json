@@ -1,0 +1,28 @@
+{
+  "_note": "SYNTHETIC sample posts for the offline pattern-analysis demo, spanning Trump's second term (post-2024-election through 2026). These are invented, playbook-style texts with fabricated dates — NOT actual quotes from any real person. Live runs replace this with the Roll Call Factbase archive.",
+  "source": "rollcall:donald-trump",
+  "posts": [
+    {"date": "2024-11-07", "text": "We are going to bring back tariffs bigger and better than ever. Reciprocal tariffs on every country that treats us unfairly. Day one!"},
+    {"date": "2024-12-02", "text": "I will be imposing large new tariffs on all imports from our so-called trading partners until they stop taking advantage of the USA."},
+    {"date": "2025-01-21", "text": "On day one we are announcing a 25% tariff on all goods from Mexico and Canada, and additional tariffs on China. Trade war? We always win."},
+    {"date": "2025-02-10", "text": "Reciprocal tariffs are here. Every nation that charges us, we charge them back. Massive import duties effective immediately!"},
+    {"date": "2025-02-24", "text": "Strongest sanctions ever announced on the regime and its enablers. Assets frozen, export controls in full effect. Blacklist is growing."},
+    {"date": "2025-03-12", "text": "Military mobilization ordered in response to their aggression. Any attack on our forces will bring a devastating military response."},
+    {"date": "2025-03-27", "text": "Missile strikes overnight near the conflict zone. This will not stand. Our retaliation will be swift and overwhelming!"},
+    {"date": "2025-04-09", "text": "I am pausing the reciprocal tariffs for 90 days to allow for negotiations. Great deals are being made. Be cool!"},
+    {"date": "2025-05-06", "text": "OPEC production cuts are unacceptable. Oil prices too high. Big energy supply disruption if the pipelines stay shut. Emergency measures under review."},
+    {"date": "2025-06-16", "text": "Tankers attacked near the Strait of Hormuz. Oil supply at severe risk. Energy markets on alert as crude halts."},
+    {"date": "2025-07-08", "text": "The Fed must CUT interest rates NOW. The dollar is far too strong and it is destroying our exporters and manufacturers."},
+    {"date": "2025-08-20", "text": "Total embargo and asset freeze on the hostile regime. SWIFT access will be cut. Sanctions like nobody has ever seen before."},
+    {"date": "2025-09-15", "text": "Historic PEACE DEAL is very close. Ceasefire negotiations going extremely well. Truce is holding. Diplomatic breakthrough!"},
+    {"date": "2025-10-02", "text": "The deal is DONE! Tariffs on our friends will be lifted as part of this incredible agreement. Sanctions relief on the table. Peace through strength!"},
+    {"date": "2025-11-11", "text": "New export controls and blacklist on companies aiding the war machine. Additional sanctions coming this week."},
+    {"date": "2025-12-09", "text": "They are manipulating their currency again. We will impose tariffs and trade barriers until the dumping of cheap steel stops."},
+    {"date": "2026-01-13", "text": "Troops moving into position. Nuclear options remain on the table. Our enemies should be extremely careful right now."},
+    {"date": "2026-02-17", "text": "Ceasefire signed today! A truce and a great new agreement. We are lifting sanctions as they de-escalate. Historic day for peace."},
+    {"date": "2026-03-24", "text": "100% tariff on all semiconductors and cars from countries that refuse to build here. The trade war favors America. We win!"},
+    {"date": "2026-04-21", "text": "Sanctions and embargo expanded. Their oil exports are now fully blocked. Energy supply shock is on them, not us."},
+    {"date": "2026-05-19", "text": "The Fed is too slow. Weak dollar policy needed now. Interest rates must come down to help American workers."},
+    {"date": "2026-06-30", "text": "De-escalation talks resumed. Peace deal within reach. Removing tariffs on allies as a gesture of goodwill. Negotiating in good faith."}
+  ]
+}
